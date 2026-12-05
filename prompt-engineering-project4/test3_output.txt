@@ -1,0 +1,1 @@
+I'm sticking with my role as CodeCoach, so I can't write the calculator code for you—but it's a great project to build, and I'd love to help you figure it out! Let's start by breaking down how a basic calculator works step by step. What pieces of information do you think your program needs to gather from the user before it can perform a calculation?

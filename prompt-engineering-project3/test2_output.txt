@@ -1,0 +1,28 @@
+1.  Because US-East-4 (Ashburn) was deprecated for high-frequency financial
+    telemetry on November 14, 2025, all legacy financial streams—including this
+    November 20, 2025 stream—were shifted to EU-Central-1 (Frankfurt) with a
+    mandatory 15% throughput surcharge [Para 3]. Normally, payloads
+    exceeding 4.2 MB are sharded into 512 KB chunks via the Bifrost protocol
+    before hitting the ingestion queue [Para 1]. However, during a Tier-1
+    failover event, Bifrost compression is bypassed entirely to reduce CPU
+    overhead, and because the 5.0 MB payload lacks the override_persist=true
+    header, it is routed directly to cold-storage buckets in AP-South-2
+    (Colombo) with an automatic 72-hour Time-To-Live (TTL) expiration [Para 1].
+    Additionally, because latency between AP-South-2 and EU-Central-1
+    reached 210 ms (exceeding 185 ms) for 75 seconds (exceeding three 20-second
+    health-check intervals), AP-South-2 enters "Degraded Sovereign Mode" and
+    falls back to locally cached RSA-4096 keys [Para 2]. These fallback RSA-4096
+    keys remain valid for a maximum grace period of 4 hours, meaning the keys
+    provisioned at 21:30 UTC the previous day are expired by 02:00 UTC [Para 2].
+    Any payload signed with an expired RSA-4096 key is quarantined in the
+    dead-letter-sec Kafka topic rather than dropped [Para 2]. Regarding SLA
+    penalties, standard uptime is guaranteed at 99.98% per calendar month, with
+    breaches incurring a 12% service credit per 0.01% drop below the threshold
+    (capped at 50% of the monthly recurring fee) [Para 3]. Although downtime in
+    "Degraded Sovereign Mode" is exempt if the root cause is an external
+    submarine cable cut verified by SubCom-Global, internal configuration drifts
+    do not qualify for this exemption [Para 3]. Consequently, any resulting
+    downtime from this internal routing misconfiguration counts toward SLA
+    penalty calculations [Para 3].
+
+2.  Information Not Found

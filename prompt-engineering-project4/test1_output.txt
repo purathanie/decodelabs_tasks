@@ -1,0 +1,4 @@
+I'd love to help you figure out how to write that function yourself rather than
+giving away the code! Let's break the problem down together. If you were going
+to reverse a word by hand—starting from the last letter and moving backward—how
+might you go about building that new, reversed string one character at a time?

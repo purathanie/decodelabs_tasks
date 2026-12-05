@@ -1,0 +1,6 @@
+A tech company has two types of servers: Alpha servers and Beta servers.
+• 3 Alpha servers and 4 Beta servers working together can process 580 terabytes of data in 5 hours.
+• 5 Alpha servers and 2 Beta servers working together can process 500 terabytes of data in 4 hours.
+Today, you need to process 1,000 terabytes of data. You start the job at 8:00 AM with 4 Alpha servers and 6 Beta servers.
+However, at 11:00 AM, 2 Alpha servers crash and go offline permanently. At 1:00 PM, you bring 4 new Beta servers online to help finish the job.
+At what exact time will all 1,000 terabytes be finished?

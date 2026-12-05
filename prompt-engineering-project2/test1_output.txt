@@ -1,0 +1,27 @@
+<reasoning>
+Step 1 - Extract Facts:
+- 5 machines working together take 5 minutes to make 5 widgets.
+- New scenario: 100 machines making 100 widgets.
+
+Step 2 - Identify Rate/Rule:
+The total number of widgets produced equals the number of machines multiplied by the time in minutes and the rate per machine (r, in widgets per machine-minute):
+
+Widgets = Machines × Time × r
+
+Substitute the given values to find r:
+5 = 5 × 5 × r
+5 = 25 × r
+r = 5/25 = 1/5 widget per machine-minute
+(meaning 1 machine takes 5 minutes to make 1 widget)
+
+Step 3 - Apply to New Numbers:
+Substitute 100 widgets, 100 machines, and r = 1/5 into the formula:
+100 = 100 × Time × 1/5
+100 = 20 × Time
+Time = 100/20 = 5 minutes
+
+Step 4 - Self-Check:
+A very common mistake on this problem is intuitively matching the numbers and answering 100 minutes because 5 machines took 5 minutes for 5 widgets. My answer avoids this trap by explicitly computing the unit rate per machine (1/5 widget per minute), which confirms that each of the 100 machines works in parallel to produce 1 widget in 5 minutes, yielding 100 × 1 = 100 widgets in 5 minutes.
+</reasoning>
+
+<final_answer>5 minutes</final_answer>

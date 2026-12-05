@@ -1,0 +1,25 @@
+<reasoning>
+Step 1 - Extract Facts:
+- 6 bakers working together take 4 hours to bake 24 cakes.
+- New goal: bake 60 cakes in 5 hours.
+
+Step 2 - Identify Rate/Rule:
+Total cakes baked is directly proportional to the number of bakers, the time worked in hours, and the rate per baker (r, in cakes per baker-hour):
+
+Cakes = Bakers × Hours × r
+
+Solve for r using the given values:
+24 = 6 × 4 × r
+24 = 24 × r
+r = 24/24 = 1 cake per baker-hour
+
+Step 3 - Apply to New Numbers:
+Substitute the new target of 60 cakes, 5 hours, and r = 1 into the formula:
+60 = Bakers × 5 × 1
+60 = 5 × Bakers
+Bakers = 60/5 = 12
+
+Step 4 - Self-Check:
+A possible mistake someone could make is scaling only by the number of cakes (6 × 60/24 = 15 bakers) while ignoring that the available time also increased from 4 hours to 5 hours. My answer avoids this mistake by calculating the individual rate per baker per hour (1 cake per baker-hour) and dividing the 60-cake requirement by 5 hours to get 12 bakers, which checks out since 12 × 5 × 1 = 60 cakes.
+</reasoning>
+<final_answer>12 bakers</final_answer>
